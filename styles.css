@@ -1,0 +1,128 @@
+
+body {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: linear-gradient(#ff477e, #70e000);
+    color: #001d3d;
+    text-shadow: 1px 1px 2px #fff;
+    margin: 0;
+}
+
+img {
+    width: 200px;
+    border: 2px solid #001d3d; 
+    border-radius: 50%;
+}
+
+h1,
+h2,
+h4,
+p {
+    width: 330px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+#header-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#header-section,
+.gift-section {
+    width: 360px;
+    margin: 0 auto;
+}
+
+#header-title {
+    font-family: "Birthstone", cursive;
+    font-size: 60px;
+    line-height: 1;
+    margin: 30px 0;
+}
+
+#name-span {
+    font-size: 80px;
+}
+
+#header-subtitle {
+    margin: 40px 0 20px;
+}
+
+#header-hint {
+    margin: 0;
+}
+
+.gift-section {
+    padding: 40px 0 0 0;
+}
+
+.gift-image {
+    width: 340px;
+    height: 340px;
+    margin: 0 auto;
+    background-image: url(images/gift-cover.jpg);
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #001d3d;
+    border-radius: 6px;
+}
+
+#gift-sunshine-img:hover,
+#gift-sunshine-img:active {
+    background-image: url(images/sunshine.gif);
+}
+
+#gift-fun-img:hover,
+#gift-fun-img:active {
+    background-image: url(images/fun.webp);
+}
+
+#gift-relax-img:hover,
+#gift-relax-img:active {
+    background-image: url(images/relax.webp);
+}
+
+#gift-cheers-img {
+    background-position: top left;
+    height: 180px;
+}
+
+#gift-cheers-img:hover,
+#gift-cheers-img:active {
+    background-image: url(images/cheers.gif);
+}
+
+#footer {
+    font-style: italic;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: inherit;
+}
+
+@media (min-width: 600px) {
+
+    #header-section,
+    .gift-section {
+        width: 420px;
+    }
+
+    h1,
+    h2,
+    h4,
+    p {
+        width: 380px;
+    }
+
+    .gift-image {
+        width: 400px;
+        height: 400px;
+    }
+
+    #gift-cheers-img {
+        height: 200px;
+    }
+}
